@@ -1,0 +1,6 @@
+joseguimaraes730\uva\br\repository\ResultadoRepository.class
+joseguimaraes730\uva\br\util\ContextListener.class
+joseguimaraes730\uva\br\model\Resultado.class
+joseguimaraes730\uva\br\util\JPAUtil.class
+joseguimaraes730\uva\br\filter\JPAFilter.class
+joseguimaraes730\uva\br\bean\RandomNumberBean.class

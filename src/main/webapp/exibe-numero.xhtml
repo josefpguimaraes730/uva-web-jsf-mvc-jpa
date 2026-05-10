@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <meta charset="UTF-8"/>
+    <title>Resultado do Cálculo</title>
+</h:head>
+<h:body>
+    <h2>Valor Aleatório Gerado</h2>
+
+    <h:panelGrid columns="2" border="1">
+        <h:outputText value="Teto numérico definido:" />
+        <h:outputText value="#{geradorNumeroBean.limiteMaximo}">
+            <f:convertNumber pattern="#,##0.00" />
+        </h:outputText>
+
+        <h:outputText value="Número gerado pela aplicação:" />
+        <h:outputText value="#{geradorNumeroBean.numeroAleatorio}" style="font-weight:bold; color:blue">
+            <f:convertNumber pattern="#,##0.00" />
+        </h:outputText>
+    </h:panelGrid>
+
+    <br/>
+    <h:link value="Realizar nova operação" outcome="gera-numero" />
+</h:body>
+</html>
